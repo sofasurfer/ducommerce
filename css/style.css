@@ -3,6 +3,62 @@
    French café / bar / old-town Bienne
    ========================================================== */
 
+@font-face {
+  font-family: "Brown";
+  src: url("../Font-Brown/BrownStd-Thin%202.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Brown";
+  src: url("../Font-Brown/BrownStd-ThinItalic%202.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Brown";
+  src: url("../Font-Brown/BrownStd-Light%202.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Brown";
+  src: url("../Font-Brown/BrownStd-Regular%202.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Brown";
+  src: url("../Font-Brown/BrownStd-Italic%202.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Brown";
+  src: url("../Font-Brown/BrownStd-Bold%202.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Brown";
+  src: url("../Font-Brown/BrownStd-BoldItalic%202.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
   --paper: #f1eadc;
   --paper-dark: #e4d9c5;
@@ -14,7 +70,7 @@
   --line: rgba(36, 34, 30, .22);
 
   --serif: "DM Serif Display", Georgia, serif;
-  --mono: "DM Mono", "Courier New", monospace;
+  --sans: "Brown", "Helvetica Neue", Arial, sans-serif;
 
   --container: 1280px;
   --gutter: clamp(20px, 4vw, 64px);
@@ -35,8 +91,8 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--mono);
-  font-size: 14px;
+  font-family: var(--sans);
+  font-size: 19px;
   line-height: 1.6;
 }
 
@@ -120,7 +176,7 @@ em {
 .eyebrow,
 .label,
 .section-number {
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: .14em;
   text-transform: uppercase;
 }
@@ -175,7 +231,7 @@ em {
 
 .nav nav a,
 .nav-cta {
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .1em;
   text-transform: uppercase;
 }
@@ -207,10 +263,10 @@ em {
 }
 
 .hero-intro {
-  max-width: 470px;
+  max-width: 540px;
   margin: 42px 0 0;
   color: #4f4a41;
-  font-size: 14px;
+  font-size: 21px;
 }
 
 .hero-actions {
@@ -226,7 +282,7 @@ em {
   gap: 25px;
   padding: 15px 20px;
   border: 1px solid var(--ink);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .08em;
   text-transform: uppercase;
   transition: .2s ease;
@@ -254,7 +310,7 @@ em {
 
 .text-link {
   position: relative;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
@@ -283,7 +339,7 @@ em {
   bottom: 0;
   padding: 15px 18px;
   background: var(--paper);
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.45;
   text-transform: uppercase;
 }
@@ -311,7 +367,7 @@ em {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 70px;
-  max-width: 850px;
+  max-width: 960px;
   color: #514c43;
 }
 
@@ -333,7 +389,7 @@ em {
 }
 
 .section-lead {
-  max-width: 440px;
+  max-width: 500px;
   align-self: end;
   color: #514c43;
 }
@@ -353,7 +409,7 @@ em {
 }
 
 .concert time {
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.2;
   text-transform: uppercase;
 }
@@ -367,7 +423,7 @@ em {
 .concert-type {
   margin: 0 0 7px;
   color: var(--wine);
-  font-size: 10px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: .1em;
 }
@@ -379,7 +435,7 @@ em {
 .concert p:last-child {
   margin: 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .concert > a {
@@ -410,7 +466,7 @@ em {
   bottom: 0;
   padding: 15px 18px;
   background: var(--paper);
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
@@ -488,7 +544,7 @@ address {
   margin-top: 55px;
   padding-bottom: 7px;
   border-bottom: 1px solid currentColor;
-  font-size: 12px;
+  font-size: 16px;
   letter-spacing: .08em;
 }
 
@@ -509,17 +565,14 @@ address {
   grid-template-columns: 2fr 1fr 1.5fr 1fr;
   gap: 40px;
   padding-bottom: 70px;
-  font-size: 11px;
+  font-size: 14px;
 }
 
-.footer-brand {
-  font-family: var(--serif);
-  font-size: 42px;
-  line-height: .85;
-}
-
-.footer-brand em {
-  color: #c79b87;
+.footer-brand img {
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  filter: brightness(0) invert(1);
 }
 
 .footer-bottom {
@@ -528,7 +581,7 @@ address {
   padding-top: 20px;
   border-top: 1px solid rgba(241, 234, 220, .2);
   color: #aaa396;
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: .1em;
   text-transform: uppercase;
 }
@@ -585,7 +638,7 @@ address {
 
 @media (max-width: 560px) {
   body {
-    font-size: 13px;
+    font-size: 17px;
   }
 
   .site-header {
